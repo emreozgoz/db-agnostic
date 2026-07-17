@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DbAgnostic.Api/DbAgnostic.Api.csproj" />
+    <Project Path="src/DbAgnostic.Core/DbAgnostic.Core.csproj" />
+    <Project Path="src/DbAgnostic.Provider.PostgreSql/DbAgnostic.Provider.PostgreSql.csproj" />
+    <Project Path="src/DbAgnostic.Provider.Sqlite/DbAgnostic.Provider.Sqlite.csproj" />
+    <Project Path="src/DbAgnostic.Provider.SqlServer/DbAgnostic.Provider.SqlServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DbAgnostic.Tests/DbAgnostic.Tests.csproj" />
+  </Folder>
+</Solution>

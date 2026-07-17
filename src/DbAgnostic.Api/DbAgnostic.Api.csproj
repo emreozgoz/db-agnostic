@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DbAgnostic.Api</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    API hangi providerlari DESTEKLEDIGINI burada secer.
+    Tek bir veritabani ile dagitim yapacaksaniz yalnizca ilgili satiri birakin:
+    kullanmadiginiz surucu binary'ye hic girmez.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\DbAgnostic.Core\DbAgnostic.Core.csproj" />
+    <ProjectReference Include="..\DbAgnostic.Provider.PostgreSql\DbAgnostic.Provider.PostgreSql.csproj" />
+    <ProjectReference Include="..\DbAgnostic.Provider.SqlServer\DbAgnostic.Provider.SqlServer.csproj" />
+    <ProjectReference Include="..\DbAgnostic.Provider.Sqlite\DbAgnostic.Provider.Sqlite.csproj" />
+  </ItemGroup>
+
+</Project>

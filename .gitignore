@@ -1,0 +1,21 @@
+# Build
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# IDE / kullaniciya ozel
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Yerel veritabani dosyalari (demo)
+*.db
+*.db-shm
+*.db-wal
+
+# Sirlar — asla commit'lenmez; ornegi .env.example
+.env
